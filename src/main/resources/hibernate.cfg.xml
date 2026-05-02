@@ -1,0 +1,22 @@
+<hibernate-configuration>
+ <session-factory>
+
+  <!-- MySQL Driver (IMPORTANT FIX) -->
+  <property name="hibernate.connection.driver_class">com.mysql.jdbc.Driver</property>
+
+  <!-- DB Connection -->
+  <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/fsadendexam</property>
+  <property name="hibernate.connection.username">root</property>
+  <property name="hibernate.connection.password">Navya*2006</property>
+
+  <!-- Dialect -->
+  <property name="hibernate.dialect">org.hibernate.dialect.MySQL5Dialect</property>
+
+  <!-- Auto Table Creation -->
+  <property name="hibernate.hbm2ddl.auto">update</property>
+
+  <!-- Mapping -->
+  <mapping class="com.klef.fsad.exam.Vehicle"/>
+
+ </session-factory>
+</hibernate-configuration>
